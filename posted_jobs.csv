@@ -1,4 +1,85 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+［ETAS］Vehicle Diagnostics Customer Solution Engineer_Manufacturing Diagnostics,Full-time,"必須（MUST）
+電気工学、電子工学、機械工学、ソフトウェア工学、またはその他の関連分野の学士号または修士号
+自動車業界および技術分野における最低2年の経験
+Windows 7（32/64ビット）、Windows 10（32/64ビット）、Windows 11（32/64ビット）の実務知識
+VMWAREおよびVirtual Boxアプリケーションツールの実務知識（新しいテスト環境プラットフォームを作成するために使用）
+Windowsのバックグラウンドサービスに関する理解
+Windowsネットワーキング（TCP/IPおよびDHCP）の基本的な知識と理解
+車両診断に関する知識と理解（KWP2000、ISO14230、ISO15765、J1939、ISO14229、ISO13400など、少なくとも1つの自動車診断プロトコル）
+WiresharkおよびCANログ（DoIPおよびCAN）に関する知識
+配線図及び電気回路図に関する知識と理解
+発生した問題を特定し、デバッグする能力
+自身のワークロードを設定、管理、計画できる能力
+日本国内の顧客拠点に加え、海外（欧州・中国等）への出張に対応できること
+ネイティブレベルの日本語力およびビジネスレベルの英語コミュニケーション能力
+歓迎（WANT）
+ECUのOEM要件および診断に関する深い理解（例：ECUソフトウェアダウンロード、コンフィグレーション）
+ODXおよびOTXに関する知識
+Microsoft SQL Serverに関する知識
+XMLファイルに関する知識
+JIRAの実務知識
+Bosch車両モデルVSIシミュレーターツールの使用に関する知識
+VCATSアプリケーションおよびオープンソースのWiresharkアプリケーションの使用経験",Mid-Senior Level,"ETAS - Yokohama, Kanagawa, Japan",Engineering,2026-11-24,,"ETASはOEMの車両生産工場向けに、製造過程における検査、完成車検査、各検査結果の管理、収集、分析を行う統合ソリューション「GRADE-X VCATS」、製造する車両に合わせてラインサイドでECUの書換えと設定を行う「フラッシュタワー」などを提供しています。
+これらのMD工場診断ソリューションの日本における事業展開・拡大を支援する、カスタマー・ソリューション・エンジニアを募集します。
+本ポジションは日本のOEMの担当部署とMDのグローバル組織をつなぐ主要な技術窓口としての役割を担います。日本市場のニーズを把握し、OEMの課題を特定するとともに、MDの製品やサービスをOEMの環境に適したソリューションとして具体化し、提案します。
+主な職務内容と役割
+ビジネス機会の特定および案件獲得のリード（主要業務）
+工場診断ソリューション事業の持続的な成長を実現するため、新たなビジネス機会、市場、および顧客セグメントを特定・評価し、開拓を推進する。
+営業、顧客、プロダクト部門間の戦略的な窓口として、市場ニーズと製品の対応能力の整合を図る。
+顧客セグメント、価値提案、競合他社の動向を継続的に調査し、市場のニーズや知見をプロダクトマネジメントへ共有することで、製品ビジョンおよびロードマップの策定に貢献する。
+営業による製品・ソリューション提案の支援（主要業務）
+営業チームと密接に連携し、プリセールス活動に参画する。技術エキスパートとして、既存製品および顧客別にカスタマイズしたソリューションを顧客に紹介・実演する。
+製品ビジョン、機能、ビジネス価値を顧客に明確に伝えるため、プリセールス資料、顧客向け文書、およびトレーニング資料の作成を支援する。
+顧客要件の明確化およびソリューションの仕様策定（スキル・経験に応じて担当）
+社内外の顧客と深く連携し、工場診断および製品検査・テストに関するニーズを分析し明確化する。
+ユーザー要求仕様書を作成し、ビジネスニーズを実行可能な技術ソリューションおよびチームのバックログへ落とし込む。
+明確な受け入れ基準を定義する。コンセプトおよび技術の一貫性を維持しながら、技術ソリューションとプログラム機能を具体化する。
+技術的な導入支援および品質保証（スキル・経験に応じて担当）
+車両メーカーの生産ラインで実行される工場診断のテストシーケンスを作成する。
+ハードウェアおよびソフトウェアソリューション（例：診断テストシーケンス、ランタイム環境、サーバー構成、工場固有のネットワーク）の現地導入、設定、試験を担当する。
+現地での検証およびトラブルシューティングを主導し、プロジェクト遂行中に生じる複雑な技術課題を、単独または最小限の支援で解決する。
+検証テスト文書を作成・更新し、QA（品質保証）および本番リリースのレビューに参画する。
+
+必須（MUST）
+電気工学、電子工学、機械工学、ソフトウェア工学、またはその他の関連分野の学士号または修士号
+自動車業界および技術分野における最低2年の経験
+Windows 7（32/64ビット）、Windows 10（32/64ビット）、Windows 11（32/64ビット）の実務知識
+VMWAREおよびVirtual Boxアプリケーションツールの実務知識（新しいテスト環境プラットフォームを作成するために使用）
+Windowsのバックグラウンドサービスに関する理解
+Windowsネットワーキング（TCP/IPおよびDHCP）の基本的な知識と理解
+車両診断に関する知識と理解（KWP2000、ISO14230、ISO15765、J1939、ISO14229、ISO13400など、少なくとも1つの自動車診断プロトコル）
+WiresharkおよびCANログ（DoIPおよびCAN）に関する知識
+配線図及び電気回路図に関する知識と理解
+発生した問題を特定し、デバッグする能力
+自身のワークロードを設定、管理、計画できる能力
+日本国内の顧客拠点に加え、海外（欧州・中国等）への出張に対応できること
+ネイティブレベルの日本語力およびビジネスレベルの英語コミュニケーション能力
+歓迎（WANT）
+ECUのOEM要件および診断に関する深い理解（例：ECUソフトウェアダウンロード、コンフィグレーション）
+ODXおよびOTXに関する知識
+Microsoft SQL Serverに関する知識
+XMLファイルに関する知識
+JIRAの実務知識
+Bosch車両モデルVSIシミュレーターツールの使用に関する知識
+VCATSアプリケーションおよびオープンソースのWiresharkアプリケーションの使用経験
+
+給与条件：経験、前職給与、弊社内基準を考慮して決定します
+給与改定：年１回
+賞与制度：業績賞与制度有（決算期12月）
+残業：有
+勤務時間：始業9：00　終業18：00
+フレックス制度有　コアタイム11：00-15：00
+休日・休暇：完全週休2日制（土日）、祝日
+創立記念日（10月）、夏季休暇3日、年末年始休暇（6日）
+有給休暇（2年目より20日付与）、慶弔休暇　等
+計画的年次有給休暇付与制度　有
+福利厚生：通勤手当支給（当社規程による）
+社会保険完備
+確定拠出年金、退職年金制度(キャッシュバランスプラン）
+会員制福利厚生サービス　等
+定年：60歳（再雇用制度有り）",https://jobs.smartrecruiters.com/BoschGroup/744000163385639--etas-vehicle-diagnostics-customer-solution-engineer-manufacturing-diagnostics?oga=true,,Bosch Group,,Computer Software,,,,,"ETAS Japan Established in October 1998. ETAS Japan is a 100-percent subsidiary of the ETAS GmbH.
+We excel in providing innovative solutions that drive the development of embedded systems for the automotive industry and related sectors. As a systems provider, we offer a comprehensive portfolio of integrated tools and tool solutions as well as engineering services, consulting, training, and support.",https://jobs.smartrecruiters.com/BoschGroup/744000163385639--etas-vehicle-diagnostics-customer-solution-engineer-manufacturing-diagnostics,,
 [XC-CE] システムエンジニア/ System Engineer (製品:Perfectly keyless),Full-time,"自動車業界の経験
 システム開発（技術渉外）の経験
 問題/不具合が発生した時にあらゆる情報を分析し問題解決に導いた経験
